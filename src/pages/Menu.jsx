@@ -3,7 +3,6 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { ArrowRight, Plus, Search, X } from 'lucide-react'
 import { menuCategories, menuItems } from '../data/menuData'
 import useDialogFocus from '../utils/useDialogFocus'
-
 export default function Menu({ onAddToCart, onOpenReservation }) {
   const [activeCategory, setActiveCategory] = useState('all')
   const [searchQuery, setSearchQuery] = useState('')

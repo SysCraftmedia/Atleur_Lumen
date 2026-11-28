@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom'
 import { gsap, prefersReducedMotion } from '../utils/gsapUtils'
 
 import houseFilter from '../assets/img/house filter.webp'
-import butterCroissant from '../assets/img/butter croissant.webp'
+import butterCroissant from "../assets/img/Butter Croissant.webp";
 import espressoBar from '../assets/img/espresso bar.webp'
 import coffeeFlight from '../assets/img/coffee flight.webp'
 import cappuccino from '../assets/img/Cappuccino.webp'

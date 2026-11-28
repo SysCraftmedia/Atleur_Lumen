@@ -1,5 +1,4 @@
-
-import butterCroissant from '../assets/img/Butter Croissant.webp'
+import butterCroissant from "../assets/img/Butter Croissant.webp";
 import houseFilter from '../assets/img/house filter.webp'
 import mushroomToast from '../assets/img/Mushroom Toast.webp'
 import cappuccino from '../assets/img/Cappuccino.webp'
@@ -13,11 +12,10 @@ import espressoBar from '../assets/img/espresso bar.webp'
 import espresso from '../assets/img/espresso.webp'
 import flatWhite from '../assets/img/flat flite coffee.webp'
 import icedCoffee from '../assets/img/iced coffee.webp'
-import matchaLatte from '../assets/img/matcha latte.webp'
+import matchaLatte from "../assets/img/Matcha Latte.webp";
 import painAuChocolat from '../assets/img/Pain au Chocolate.webp'
 import seasonalPourOver from '../assets/img/season pose over.webp'
 import seasonalFruitTart from '../assets/img/Seasonal Fruit Tart.webp'
-
 export const galleryCategories = [
   { id: 'all', label: 'All moments' },
   { id: 'coffee', label: 'Coffee & craft' },
